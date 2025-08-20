@@ -1,0 +1,19 @@
+{
+  "name": "stremio-publicdomain-lime-demo",
+  "version": "1.2.0",
+  "description": "Stremio add-on demo: catalog + Big Buck Bunny + LimeTorrents magnets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.0.0",
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0-rc.12",
+    "p-limit": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
